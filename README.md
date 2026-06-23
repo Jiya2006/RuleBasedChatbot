@@ -1,33 +1,55 @@
-def chatbot():
-    print("🤖 ChatBot: Hello! I am Lumi Bot.")
-    print("Type 'bye' to exit.\n")
+# Rule Based Chatbot
 
-    while True:
-        user = input("You: ").lower()
+## Project Overview
 
-        if "hello" in user or "hi" in user:
-            print("🤖 ChatBot: Hi there! How can I help you?")
+This project implements a simple Rule-Based Chatbot using Python. The chatbot responds to user queries based on predefined rules and keyword matching techniques.
 
-        elif "how are you" in user:
-            print("🤖 ChatBot: I am doing great. Thanks for asking!")
+## Features
 
-        elif "your name" in user:
-            print("🤖 ChatBot: My name is Lumi Bot.")
+* Interactive Chat Interface
+* Keyword-Based Responses
+* User-Friendly Interaction
+* Exit Command Support
+* Rule-Based NLP Logic
 
-        elif "college" in user:
-            print("🤖 ChatBot: I can help with college projects and assignments.")
+## Technologies Used
 
-        elif "python" in user:
-            print("🤖 ChatBot: Python is a powerful programming language used in AI and Data Science.")
+* Python
+* Google Colab
 
-        elif "ai" in user:
-            print("🤖 ChatBot: Artificial Intelligence enables machines to learn and make decisions.")
+## Working
 
-        elif "bye" in user:
-            print("🤖 ChatBot: Goodbye! Have a great day.")
-            break
+The chatbot analyzes user input and matches keywords with predefined responses using conditional statements.
 
-        else:
-            print("🤖 ChatBot: Sorry, I don't understand that.")
+### Example
 
-chatbot()
+User: Hello
+
+Bot: Hi there! How can I help you?
+
+User: What is AI?
+
+Bot: Artificial Intelligence enables machines to learn and make decisions.
+
+User: Bye
+
+Bot: Goodbye! Have a great day.
+
+## Project Structure
+
+RuleBasedChatbot/
+
+├── Rule_Based_Chatbot.ipynb
+
+└── README.md
+
+## Future Improvements
+
+* GUI Interface
+* Voice Assistant Integration
+* More Advanced NLP Features
+* Database Connectivity
+
+## Developer
+
+Jiya Baghel
